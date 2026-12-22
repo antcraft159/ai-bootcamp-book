@@ -20,3 +20,4 @@ python -m http.server 8000
 
 - 타이타닉: seaborn 예제 데이터
 - [Wine Quality](https://doi.org/10.24432/C56S3T), [Auto MPG](https://doi.org/10.24432/C5859H), [Default of Credit Card Clients](https://doi.org/10.24432/C55S3H), [Online Retail](https://doi.org/10.24432/C5BW33)(고객마다 한 줄로 요약해 씀): UCI Machine Learning Repository, CC BY 4.0
+- [World Happiness Report](https://worldhappiness.report/) 2015~2019: 공개 자료를 나라마다 5년 평균으로 줄여 씀
